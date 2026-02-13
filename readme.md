@@ -79,7 +79,7 @@ While the accuracy is 77.20%, the **ROC-AUC is 0.97**, indicating that the model
 
 1.  **Clone the repository:**
     ```bash
-    git clone [https://github.com/YOUR_USERNAME/mindcue.git](https://github.com/YOUR_USERNAME/mindcue.git)
+    git clone [https://github.com/okaybhanusharma-afk/MindCue.git](https://github.com/okaybhanusharma-afk/MindCue.git)
     cd mindcue
     ```
 
