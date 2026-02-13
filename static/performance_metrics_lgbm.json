@@ -1,0 +1,6 @@
+{
+    "accuracy": 0.7899990214306684,
+    "macro_f1_score": 0.7383895368786,
+    "classification_report": "                      precision    recall  f1-score   support\n\n             Anxiety      0.800     0.826     0.813       725\n             Bipolar      0.846     0.748     0.794       500\n          Depression      0.750     0.707     0.728      3019\n              Normal      0.921     0.944     0.932      3208\nPersonality disorder      0.851     0.447     0.586       179\n              Stress      0.576     0.645     0.608       459\n            Suicidal      0.684     0.733     0.707      2129\n\n            accuracy                          0.790     10219\n           macro avg      0.775     0.721     0.738     10219\n        weighted avg      0.792     0.790     0.789     10219\n",
+    "roc_auc_ovr_plot": "roc_curve_lgbm.png"
+}
